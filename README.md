@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Suman 👋
+Manual tester moving into **AI engineering**. I build small tools that make AI apps testable.
 
-<!--
-**SumanGuchait/SumanGuchait** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm working on
+| Project | What it does | Links |
+|---|---|---|
+| Knowledge Base Copilot | Answers questions from documents, with citations | [Demo](#) · [Code](#) |
+| AI Quality Lab | Runs eval sets against AI apps | [Demo](#) · [Code](#) |
 
-Here are some ideas to get you started:
+## Skills
+Python · SQL · FastAPI · RAG · Evals · Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+[LinkedIn](#) · suman@example.com
